@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: orders_staging
+    description: this is a model that standardizes orders
+  
+    columns:
+      - name: order_id
+        description: this represents an identifier for each order
+
+        tests:
+          - unique
+          - not_null     
+
+      - name: customer_id
+        description: this represents the customer that placed the order
+
+        tests:
+          - not_null
+
+      - name: product_id
+        description: this represents an identifier for the product that is ordered
+
+        tests:
+          - not_null
+
+      - name: order_ts
+        description: this represents an identifier for the product that is ordered
+
+        tests:
+          - not_null
